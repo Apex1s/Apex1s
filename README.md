@@ -3,7 +3,7 @@
   <img src="assets/notebook.gif" alt="The long way home: a red-scarfed hiker and a cat cross a mountain ridge above 24 small photographs of trails, city streets, art and experiments." width="960">
 </picture>
 
-# Industrial Management engineer, Data & AI scientist in Morocco
+# Industrial Management engineer, Data & AI scientist
 
 I build models for pricing and operations, and sometimes games that make you lose at chess..
 
