@@ -7,6 +7,6 @@
 
 I build models for pricing and operations, and sometimes games that make you lose at chess..
 
-For a change of pace, try [elo -1](https://github.com/Apex1s/elo-minus-1). The goal is to survive the opening, not win the game.
+For a change of pace, try [elo -1]([https://github.com/Apex1s/elo-minus-1](https://apex1s.github.io/elo-minus-1/)). The goal is to survive the opening, not win the game.
 
 [Visit my portfolio](https://apex1s.github.io/)
